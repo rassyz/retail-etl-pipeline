@@ -1,0 +1,61 @@
+id_pelanggan,nama,email,no_hp,tgl_daftar,kota
+POS-001,BUDI SANTOSO,budi.santoso0@gmail.com,081043321819,14/01/2023,JAKARTA
+POS-002,Siti Nugraha,siti.nugraha1@gmail.com,081338908386,08/08/2025,TANGERANG
+POS-003,Agus Handayani,agus.handayani2@gmail.com,084026542351,03/07/2023,BEKASI
+POS-004,DEWI WIJAYA,dewi.wijaya3@gmail.com,085594078161,18/05/2025,DEPOK
+POS-005,rina saputri,rina.saputri4@gmail.com,089593103413,28/02/2024,BOGOR
+POS-006,  Joko Setiawan ,joko.setiawan5@gmail.com,084752553419,21/03/2025,BANDUNG
+POS-007,SRI SAPUTRA,sri.saputra6@gmail.com,083276483503,27/01/2024,SURABAYA
+POS-008,ANDI WULANDARI,andi.wulandari7@gmail.com,086413953767,05/05/2023,SEMARANG
+POS-009,FITRI PUSPITA,fitri.puspita8@gmail.com,083884969653,05/09/2024,YOGYAKARTA
+POS-010,  Bambang Nugroho ,bambang.nugroho9@gmail.com,081012269166,20/08/2025,MEDAN
+POS-011,RATNA FIRMANSYAH,ratna.firmansyah10@gmail.com,084801845146,06/08/2023,JAKARTA
+POS-012,EKO ANGGRAINI,eko.anggraini11@gmail.com,084828148932,12/03/2025,Tangerang
+POS-013,Maya Pratama,maya.pratama12@gmail.com,088095701543,02/04/2025,Bekasi
+POS-014,dedi utami,dedi.utami13@gmail.com,081171822782,09/09/2025,Depok
+POS-015,Lilis Maulana,lilis.maulana14@gmail.com,086383465787,04/04/2023,BOGOR
+POS-016,hendra kusuma,hendra.kusuma15@gmail.com,081509839301,23/11/2023,BANDUNG
+POS-017,yuni ramadhan,yuni.ramadhan16@gmail.com,083105183473,18/03/2025,Surabaya
+POS-018,Rudi Safitri,rudi.safitri17@gmail.com,089973763116,12/07/2024,Semarang
+POS-019,Ani Hidayat,ani.hidayat18@gmail.com,087010651333,18/08/2023,YOGYAKARTA
+POS-020,teguh putra,teguh.putra19@gmail.com,086247317810,21/09/2023,Medan
+POS-021,  Wulan Santoso ,wulan.santoso20@gmail.com,081326773602,13/01/2024,JAKARTA
+POS-022,Fajar Nugraha,fajar.nugraha21@gmail.com,084746872343,02/10/2025,TANGERANG
+POS-023,Intan Handayani,intan.handayani22@gmail.com,088050097882,02/09/2023,BEKASI
+POS-024,bagus wijaya,bagus.wijaya23@gmail.com,082191361939,20/01/2025,DEPOK
+POS-025,Rizky Saputri,rizky.saputri24@gmail.com,081699854353,09/07/2023,Bogor
+POS-026,  Putri Setiawan ,putri.setiawan25@gmail.com,084751079911,18/04/2025,BANDUNG
+POS-027,  Arief Saputra ,arief.saputra26@gmail.com,084251354278,23/05/2025,Surabaya
+POS-028,  Sari Wulandari ,sari.wulandari27@gmail.com,088084124118,05/05/2024,Semarang
+POS-029,Dian Puspita,dian.puspita28@gmail.com,089353487401,21/07/2024,YOGYAKARTA
+POS-030,  Ilham Nugroho ,ilham.nugroho29@gmail.com,080052427868,01/02/2023,MEDAN
+POS-031,nurul firmansyah,nurul.firmansyah30@gmail.com,082805982620,10/06/2023,JAKARTA
+POS-032,  Galih Anggraini ,galih.anggraini31@gmail.com,085331586923,28/03/2023,Tangerang
+POS-033,  Ayu Pratama ,ayu.pratama32@gmail.com,086025634216,28/01/2024,BEKASI
+POS-034,rahmat utami,rahmat.utami33@gmail.com,083375433036,11/05/2023,DEPOK
+POS-035,DINA MAULANA,dina.maulana34@gmail.com,084586850142,19/05/2023,BOGOR
+POS-036,Bayu Kusuma,bayu.kusuma35@gmail.com,081965569816,19/04/2024,Bandung
+POS-037,citra ramadhan,citra.ramadhan36@gmail.com,080608835615,20/06/2025,Surabaya
+POS-038,  Fikri Safitri ,fikri.safitri37@gmail.com,081484656482,07/07/2025,SEMARANG
+POS-039,lestari hidayat,lestari.hidayat38@gmail.com,086299468044,07/07/2025,Yogyakarta
+POS-040,  Budi Putra ,budi.putra39@gmail.com,089577738721,10/09/2025,MEDAN
+POS-041,  Siti Santoso ,siti.santoso40@gmail.com,089513433200,08/08/2025,JAKARTA
+POS-042,Agus Nugraha,agus.nugraha41@gmail.com,081769367632,21/12/2023,TANGERANG
+POS-043,  Dewi Handayani ,dewi.handayani42@gmail.com,081632870831,15/03/2024,BEKASI
+POS-044,  Rina Wijaya ,rina.wijaya43@gmail.com,088895798687,06/12/2024,DEPOK
+POS-045,Joko Saputri,joko.saputri44@gmail.com,087434873471,23/05/2023,BOGOR
+POS-046,sri setiawan,sri.setiawan45@gmail.com,084558122362,23/04/2023,BANDUNG
+POS-047,andi saputra,andi.saputra46@gmail.com,086658760366,25/10/2025,SURABAYA
+POS-048,Fitri Wulandari,fitri.wulandari47@gmail.com,080967054668,24/12/2025,SEMARANG
+POS-049,  Bambang Puspita ,bambang.puspita48@gmail.com,089373467065,22/11/2024,Yogyakarta
+POS-050,RATNA NUGROHO,ratna.nugroho49@gmail.com,082729806990,03/11/2024,Medan
+POS-051,Eko Firmansyah,eko.firmansyah50@gmail.com,082720465375,11/07/2024,JAKARTA
+POS-052,  Maya Anggraini ,maya.anggraini51@gmail.com,086417080531,25/11/2023,TANGERANG
+POS-053,  Dedi Pratama ,dedi.pratama52@gmail.com,080330923271,19/04/2024,Bekasi
+POS-054,Lilis Utami,lilis.utami53@gmail.com,084529912419,01/05/2025,Depok
+POS-055,hendra maulana,hendra.maulana54@gmail.com,086631931491,26/10/2023,BOGOR
+POS-056,Yuni Kusuma,yuni.kusuma55@gmail.com,085865185067,04/07/2024,BANDUNG
+POS-057,  Rudi Ramadhan ,rudi.ramadhan56@gmail.com,087262849877,14/12/2025,SURABAYA
+POS-058,ANI SAFITRI,ani.safitri57@gmail.com,084531473799,22/07/2024,Semarang
+POS-059,  Teguh Hidayat ,teguh.hidayat58@gmail.com,080752735454,20/12/2024,YOGYAKARTA
+POS-060,WULAN PUTRA,wulan.putra59@gmail.com,088083136783,23/08/2025,Medan

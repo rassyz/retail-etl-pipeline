@@ -1,0 +1,54 @@
+id_pelanggan,nama,email,no_hp,tgl_daftar,kota
+ONL-001,Budi Santoso,budi.santoso0@gmail.com,+6281043321819,2023-01-14,Jakarta
+ONL-002,Siti Nugraha,siti.nugraha1@gmail.com,+6281338908386,2025-08-08,Tangerang
+ONL-003,  Agus Handayani ,agus.handayani2@gmail.com,+6284026542351,2023-07-03,Bekasi
+ONL-004,Dewi Wijaya,dewi.wijaya3@gmail.com,+6285594078161,2025-05-18,Depok
+ONL-005,rina saputri,rina.saputri4@gmail.com,+6289593103413,2024-02-28,Bogor
+ONL-006,Joko Setiawan,joko.setiawan5@gmail.com,+6284752553419,2025-03-21,Bandung
+ONL-007,SRI SAPUTRA,sri.saputra6@gmail.com,+6283276483503,2024-01-27,Surabaya
+ONL-008,Andi Wulandari,andi.wulandari7@gmail.com,+6286413953767,2023-05-05,Semarang
+ONL-009,Fitri Puspita,fitri.puspita8@gmail.com,+6283884969653,2024-09-05,Yogyakarta
+ONL-010,  Bambang Nugroho ,bambang.nugroho9@gmail.com,+6281012269166,2025-08-20,Medan
+ONL-011,RATNA FIRMANSYAH,ratna.firmansyah10@gmail.com,+6284801845146,2023-08-06,Jakarta
+ONL-012,  Eko Anggraini ,eko.anggraini11@gmail.com,+6284828148932,2025-03-12,Tangerang
+ONL-013,maya pratama,maya.pratama12@gmail.com,+6288095701543,2025-04-02,Bekasi
+ONL-014,Dedi Utami,dedi.utami13@gmail.com,+6281171822782,2025-09-09,Depok
+ONL-015,Lilis Maulana,lilis.maulana14@gmail.com,+6286383465787,2023-04-04,Bogor
+ONL-016,hendra kusuma,hendra.kusuma15@gmail.com,+6281509839301,2023-11-23,Bandung
+ONL-017,  Yuni Ramadhan ,yuni.ramadhan16@gmail.com,+6283105183473,2025-03-18,Surabaya
+ONL-018,RUDI SAFITRI,rudi.safitri17@gmail.com,+6289973763116,2024-07-12,Semarang
+ONL-019,  Ani Hidayat ,ani.hidayat18@gmail.com,+6287010651333,2023-08-18,Yogyakarta
+ONL-020,  Teguh Putra ,teguh.putra19@gmail.com,+6286247317810,2023-09-21,Medan
+ONL-021,WULAN SANTOSO,wulan.santoso20@gmail.com,+6281326773602,2024-01-13,Jakarta
+ONL-022,Fajar Nugraha,fajar.nugraha21@gmail.com,+6284746872343,2025-10-02,Tangerang
+ONL-023,  Intan Handayani ,intan.handayani22@gmail.com,+6288050097882,2023-09-02,Bekasi
+ONL-024,bagus wijaya,bagus.wijaya23@gmail.com,+6282191361939,2025-01-20,Depok
+ONL-025,RIZKY SAPUTRI,rizky.saputri24@gmail.com,+6281699854353,2023-07-09,Bogor
+ONL-026,Fajar Santoso,fajar.santoso60@gmail.com,+6287701436349,2025-08-12,Jakarta
+ONL-027,INTAN NUGRAHA,intan.nugraha61@gmail.com,+6288568557444,2025-02-08,Tangerang
+ONL-028,bagus handayani,bagus.handayani62@gmail.com,+6283518233749,2025-09-25,Bekasi
+ONL-029,RIZKY WIJAYA,rizky.wijaya63@gmail.com,+6284134352408,2023-05-05,Depok
+ONL-030,PUTRI SAPUTRI,putri.saputri64@gmail.com,+6280842710947,2024-08-16,Bogor
+ONL-031,  Arief Setiawan ,,+6282047116719,2023-11-21,Bandung
+ONL-032,sari saputra,,+6282294131869,2023-10-20,Surabaya
+ONL-033,dian wulandari,,+6288677496499,2025-10-02,Semarang
+ONL-034,ilham puspita,,+6281334123281,2024-01-06,Yogyakarta
+ONL-035,NURUL NUGROHO,nurul.nugroho69@gmail.com,+6287974034471,2024-04-22,Medan
+ONL-036,galih firmansyah,galih.firmansyah70@gmail.com,+6289361832421,2024-03-02,Jakarta
+ONL-037,ayu anggraini,ayu.anggraini71@gmail.com,+6289947174648,2024-08-18,Tangerang
+ONL-038,rahmat pratama,rahmat.pratama72@gmail.com,+6281906594013,2025-10-22,Bekasi
+ONL-039,  Dina Utami ,dina.utami73@gmail.com,+6280490278742,2025-07-19,Depok
+ONL-040,bayu maulana,bayu.maulana74@gmail.com,+6287175655125,2024-12-14,Bogor
+ONL-041,CITRA KUSUMA,citra.kusuma75@gmail.com,,2025-07-25,Bandung
+ONL-042,  Fikri Ramadhan ,fikri.ramadhan76@gmail.com,,2023-08-21,Surabaya
+ONL-043,lestari safitri,lestari.safitri77@gmail.com,+6283482477109,2025-04-26,Semarang
+ONL-044,budi hidayat,budi.hidayat78@gmail.com,+6282480861317,2023-11-04,Yogyakarta
+ONL-045,  Siti Putra ,siti.putra79@gmail.com,+6287484677378,2023-07-05,Medan
+ONL-046,agus santoso,agus.santoso80@gmail.com,+6289821465840,2024-12-10,Jakarta
+ONL-047,DEWI NUGRAHA,dewi.nugraha81@gmail.com,+6289972787558,2024-09-25,Tangerang
+ONL-048,RINA HANDAYANI,rina.handayani82@gmail.com,+6287533963605,2025-08-24,Bekasi
+ONL-049,joko wijaya,joko.wijaya83@gmail.com,+6286627028951,2023-08-28,Depok
+ONL-050,SRI SAPUTRI,sri.saputri84@gmail.com,+6288702621745,2024-12-20,Bogor
+ONL-051,BUDI SANTOSO,budi.santoso0@gmail.com,+6281043321819,2023-01-14,Jakarta
+ONL-052,SITI NUGRAHA,siti.nugraha1@gmail.com,+6281338908386,2025-08-08,Tangerang
+ONL-053,  AGUS HANDAYANI ,agus.handayani2@gmail.com,+6284026542351,2023-07-03,Bekasi

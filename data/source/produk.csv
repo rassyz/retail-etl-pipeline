@@ -1,0 +1,28 @@
+id_produk,nama_produk,kategori,harga
+PRD-01,Kopi Bubuk 200g,MINUMAN,28500
+PRD-02,Teh Celup 25s,minuman,9800
+PRD-03,Susu UHT 1L,MINUMAN,18900
+PRD-04,Air Mineral 600ml,Minuman,3500
+PRD-05,Jus Jeruk 1L,minuman,
+PRD-06,Beras Premium 5kg,MAKANAN,68500
+PRD-07,Mie Instan Goreng,Makanan,3200
+PRD-08,Minyak Goreng 2L,makanan,38900
+PRD-09,Gula Pasir 1kg,Makanan ,17500
+PRD-10,Telur Ayam 1kg,Makanan,26900
+PRD-11,Roti Tawar,Makanan,15800
+PRD-12,Keripik Singkong,Snack ,
+PRD-13,Biskuit Coklat,Snack ,11200
+PRD-14,Kacang Almond 100g,SNACK,24900
+PRD-15,Permen Mint,Snack,5000
+PRD-16,Sabun Mandi Cair,Perawatan ,23400
+PRD-17,Shampoo 340ml,perawatan,31700
+PRD-18,Pasta Gigi 225g,Perawatan,14900
+PRD-19,Deterjen Bubuk 800g,KEBUTUHAN RUMAH,19800
+PRD-20,Pembersih Lantai 800ml,Kebutuhan Rumah ,
+PRD-21,Tisu Wajah 250s,Kebutuhan Rumah,12700
+PRD-22,Sabun Cuci Piring 800ml,Kebutuhan Rumah,15400
+PRD-23,Baterai AA 4pcs,Kebutuhan Rumah ,22100
+PRD-24,Kopi Saring 100g,Minuman ,19800
+PRD-25,Keju Slice 10s,Makanan ,16900
+PRD-01,Kopi Bubuk 200g,MINUMAN,28500
+PRD-08,Minyak Goreng 2L,makanan,38900
