@@ -3,15 +3,15 @@ services:
     image: postgres:16-alpine
     container_name: retail_etl_db
     environment:
-      POSTGRES_USER: etl
-      POSTGRES_PASSWORD: p455w0rd
-      POSTGRES_DB: retail_dw
+      POSTGRES_USER: rassyz
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_DB: ${DB_NAME}
     ports:
-      - "5433:5432"
+      - "5432:5432"
     volumes:
       - pgdata:/var/lib/postgresql/data
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U etl -d retail_dw"]
+      test: ["CMD-SHELL", "pg_isready -U rassyz -d ${DB_NAME}"]
       interval: 5s
       timeout: 3s
       retries: 10
